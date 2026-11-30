@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+nav {
+    background-color: blue;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: background-color 0.4s ease;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+    background: transparent;
+    text-decoration: underline;
+}
+
+nav a:hover ::after {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 10px;
+    }
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+} 
+section {
+    padding: 40px 20px;
+    min-height: 200px;
+}
