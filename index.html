@@ -1,43 +1,92 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Landing Page</title>
+    <title>AURÉLLE | Jewellery</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+
+    <nav id="navbar">
+        <a href="#home" class="logo">AURÉLLE.</a>
+
+        <button class="menu" id="menuBtn">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#collection">Collection</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
 
-    <h1 id="home">Welcome to My Website</h1>
-    <p>Welcome to my website. Explore our services and learn more about us.</p>
-
-    <section id="about">
-        <h2>About Us</h2>
-        <p>This is About section.</p>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">TIMELESS BEAUTY • ETERNAL STYLE</p>
+            <h1>Elegance That <br> Speaks For You.</h1>
+            <p class="description">
+                Discover the art of fine jewellery.
+                Designed to celebrate your beauty and every special moment.
+            </p>
+            <a href="#collection" class="btn">Explore Collection</a>
+        </div>
     </section>
 
-    <section id="services">
-        <h2>Our Services</h2>
-        <p>This is Services section.</p>
+    <section class="about" id="about">
+        <p class="small-title">THE ART OF ELEGANCE</p>
+        <h2>Beauty in Every Detail</h2>
+        <p>
+            At AURÉLLE, we believe every piece of jewellery tells a story.
+            Our timeless designs bring together elegance, beauty and
+            sophistication to make your moments unforgettable.
+        </p>
     </section>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>This is Contact section.</p>
+    <section class="collection" id="collection">
+        <p class="small-title">OUR SELECTION</p>
+        <h2>Discover Our Collection</h2>
+
+        <div class="products">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700" alt="Gold necklace">
+                <h3>Elegant Necklaces</h3>
+                <p>Grace in every detail.</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Gold earrings">
+                <h3>Classic Earrings</h3>
+                <p>A sparkle of elegance.</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700" alt="Diamond ring">
+                <h3>Timeless Rings</h3>
+                <p>Made for special moments.</p>
+            </div>
+        </div>
     </section>
 
-        <section id="services">
-        <h2>Our Services</h2>
-        <p>This is Services section.</p>
+    <section class="quote">
+        <h2>“Elegance is the only beauty that never fades.”</h2>
+        <p>— AURÉLLE</p>
     </section>
-     
-<script src="javascript.js"></script>
+
+    <section class="contact" id="contact">
+        <p class="small-title">LET'S CONNECT</p>
+        <h2>Discover Your Elegance</h2>
+        <p>Every beautiful story begins with a little sparkle.</p>
+        <a href="mailto:hello@example.com" class="btn">Contact Us</a>
+    </section>
+
+    <footer>
+        <h2>AURÉLLE.</h2>
+        <p>Timeless Beauty. Eternal Elegance.</p>
+        <p>© 2026 AURÉLLE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="javascript.js"></script>
 </body>
 </html>

@@ -1,14 +1,25 @@
 
+const navbar = document.getElementById("navbar");
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
 
-window.addEventListener("scroll", function() {
-
-    let navbar = document.querySelector("nav");
-
-    if(window.scrollY >50){
-        navbar.style.backgroundColor = "black"; 
+// Navbar background changes on scroll
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
     }
-    else {
-          navbar.style.backgroundColor = "blue";
- 
-    }
+});
+
+// Mobile menu
+menuBtn.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+});
+
+// Close menu after clicking a link
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+    });
 });
